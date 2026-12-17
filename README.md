@@ -1,11 +1,11 @@
-# مكتبة ai_dynamo للغة APL
+# مكتبة dynamo للغة APL
 
-مكتبة ai_dynamo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynamo`.
+مكتبة dynamo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynamo`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل ai_dynamo
+عمار مكتبة تحميل dynamo
 ```
 
 أو من داخل مشروعك:
