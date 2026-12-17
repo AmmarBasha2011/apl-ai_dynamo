@@ -1,9 +1,9 @@
 {
-  "name": "ai_dynamo",
+  "name": "dynamo",
   "package": "ai-dynamo",
   "version": "1.0.0",
-  "title": "مكتبة ai_dynamo للغة APL",
-  "description": "مكتبة ai_dynamo للغة APL. كلمات عربية للغة APL تلف حزمة dynamo.",
+  "title": "مكتبة dynamo للغة APL",
+  "description": "مكتبة dynamo للغة APL. كلمات عربية للغة APL تلف حزمة dynamo.",
   "entry": "ai_dynamo_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
