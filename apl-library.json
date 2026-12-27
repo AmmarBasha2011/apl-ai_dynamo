@@ -1,21 +1,20 @@
 {
-  "name": "dynamo",
-  "package": "ai-dynamo",
-  "version": "1.0.0",
-  "title": "مكتبة dynamo للغة APL",
-  "description": "مكتبة dynamo للغة APL. كلمات عربية للغة APL تلف حزمة dynamo. dynamo (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
-  "entry": "ai_dynamo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ai-dynamo",
-    "dynamo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ai_dynamo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ai_dynamo"
+ "name": "dynamo",
+ "package": "ai-dynamo",
+ "version": "1.0.0",
+ "title": "مكتبة dynamo للغة APL",
+ "description": "مكتبة dynamo للغة APL. كلمات عربية للغة APL تلف حزمة dynamo. dynamo (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
+ "entry": "ai_dynamo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ai-dynamo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ai_dynamo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ai_dynamo"
 }
